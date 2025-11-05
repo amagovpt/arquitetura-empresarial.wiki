@@ -1,0 +1,9 @@
+Os territórios inteligentes são cidades, regiões ou áreas que utilizam, de forma coordenada e estratégica, tecnologias de informação, comunicação e análise de dados para gerir melhor os seus serviços, infraestruturas e recursos. O objetivo é simples: colocar a inovação e o conhecimento ao serviço de um desenvolvimento territorial mais equilibrado, sustentável e centrado nas pessoas. 
+
+Num território inteligente, o essencial é transformar dados em ação. Recolher informação sobre mobilidade, energia, ambiente ou serviços públicos, analisá-la e aplicá-la de forma prática, para melhorar a qualidade de vida, impulsionar a economia e reforçar a sustentabilidade ambiental. 
+
+Em Portugal, esta visão está enquadrada pela Estratégia Nacional de Territórios Inteligentes (ENTI), que define os princípios e objetivos para a digitalização e integração inteligente dos territórios. A ENTI promove uma administração pública mais eficiente, sustentável e centrada no cidadão, apoiando-se em eixos estratégicos como a governação colaborativa, o uso de dados, a interoperabilidade e a inovação nos serviços públicos. 
+
+A estratégia baseia-se em três grandes pilares: (i) uma governação aberta e participada, (ii) a mobilização de soluções tecnológicas e digitais para potenciar serviços e infraestruturas inteligentes e (iii) o uso estratégico de dados para decisões mais eficazes e transparentes. Estes pilares orientam municípios e comunidades intermunicipais na criação de projetos coerentes e alinhados com a política nacional de transformação digital do território. 
+
+O conceito de território inteligente vai, por isso, além da tecnologia. É um modelo de planeamento e gestão que aposta na colaboração entre entidades públicas, privadas e a sociedade civil, encarando o território como um sistema integrado. A digitalização é o meio, não o fim, para alcançar maior coesão, acessibilidade, inclusão e resiliência. 
