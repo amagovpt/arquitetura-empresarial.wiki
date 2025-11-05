@@ -6,6 +6,8 @@ Os seus membros podem explorar temas essenciais da estratégia, como a Plataform
 
 Explore, partilhe e contribua: cada participação aproxima-nos de um futuro mais inteligente para todos. 
 
+
+
 <p align="center">
   <a href="https://territoriosinteligentes.gov.pt/" target="_blank">
     <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20os%20Territórios%20Inteligentes-22b373?style=for-the-badge&logoColor=white" alt="Saiba mais sobre os Territórios Inteligentes">
