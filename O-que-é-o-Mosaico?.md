@@ -12,10 +12,16 @@ Mais do que uma abordagem técnica, o Mosaico é um espaço de colaboração ent
 
 Curiosidade despertada? Pode conhecer o Mosaico em detalhe, os seus princípios, materiais de apoio, iniciativas em curso e resultados alcançados na sua jornada coletiva nos seguintes links: 
 
-Botões: 
 
-Saiba mais sobre o Mosaico 
-
-Área técnica dos Territórios Inteligentes 
-
-Mais comunidades de prática do Mosaico 
+.
+<p align="center">
+  <a href="https://mosaico.gov.pt/" target="_blank">
+    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico-0a02a2?style=for-the-badge&logoColor=white" alt="Saiba mais sobre o Mosaico">
+  </a>
+  <a href="https://mosaico.gov.pt/areas-tecnicas/territorios-inteligentes" target="_blank">
+    <img src="https://img.shields.io/badge/Área%20técnica%20dos%20Territórios%20Inteligentes-0a02a2?style=for-the-badge&logoColor=white" alt="Área técnica dos Territórios Inteligentes">
+  </a>
+  <a href="https://mosaico.gov.pt/comunidades-de-pratica" target="_blank">
+    <img src="https://img.shields.io/badge/Mais%20comunidades%20de%20prática%20do%20Mosaico-0a02a2?style=for-the-badge&logoColor=white" alt="Mais comunidades de prática do Mosaico">
+  </a>
+</p>
