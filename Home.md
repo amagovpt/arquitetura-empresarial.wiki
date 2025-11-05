@@ -7,16 +7,19 @@ Os seus membros podem explorar temas essenciais da estratégia, como a Plataform
 Explore, partilhe e contribua: cada participação aproxima-nos de um futuro mais inteligente para todos. 
 
 <p align="center">
-  <a href="https://territoriosinteligentes.gov.pt/" target="_blank">
-    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20os%20Territ%C3%B3rios%20Inteligentes-22b373?style=for-the-badge&logoColor=white" alt="Saiba mais sobre os Territórios Inteligentes">
-  </a>
-  &nbsp;
-  <a href="https://mosaico.gov.pt/" target="_blank">
-    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico-0a02a2?style=for-the-badge&logoColor=white" alt="Saiba mais sobre o Mosaico">
-  </a>
-  &nbsp;
-  <a href="https://github.com/AMA-Portugal" target="_blank">
-    <img src="https://img.shields.io/badge/C%C3%B3digo%20de%20Conduta-ffffff?style=for-the-badge&logoColor=black" alt="Código de Conduta">
+  <a href="https://territoriosinteligentes.gov.pt/" style="background-color:#22b373; color:white; padding:10px 18px; text-decoration:none; border-radius:8px; font-weight:bold;">
+    Saiba mais sobre os Territórios Inteligentes
   </a>
 </p>
 
+<p align="center">
+  <a href="https://mosaico.gov.pt/" style="background-color:#0a02a2; color:white; padding:10px 18px; text-decoration:none; border-radius:8px; font-weight:bold;">
+    Saiba mais sobre o Mosaico
+  </a>
+</p>
+
+<p align="center">
+  <a href="[INSERE_AQUI_LINK_PARA_O_CODIGO_DE_CONDUTA]" style="background-color:#6c757d; color:white; padding:10px 18px; text-decoration:none; border-radius:8px; font-weight:bold;">
+    Código de Conduta
+  </a>
+</p>
