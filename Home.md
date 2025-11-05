@@ -6,10 +6,17 @@ Os seus membros podem explorar temas essenciais da estratégia, como a Plataform
 
 Explore, partilhe e contribua: cada participação aproxima-nos de um futuro mais inteligente para todos. 
 
-Botões:  
+<p align="center">
+  <a href="https://territoriosinteligentes.gov.pt/" target="_blank">
+    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20os%20Territ%C3%B3rios%20Inteligentes-22b373?style=for-the-badge&logoColor=white" alt="Saiba mais sobre os Territórios Inteligentes">
+  </a>
+  &nbsp;
+  <a href="https://mosaico.gov.pt/" target="_blank">
+    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico-0a02a2?style=for-the-badge&logoColor=white" alt="Saiba mais sobre o Mosaico">
+  </a>
+  &nbsp;
+  <a href="https://github.com/AMA-Portugal" target="_blank">
+    <img src="https://img.shields.io/badge/C%C3%B3digo%20de%20Conduta-ffffff?style=for-the-badge&logoColor=black" alt="Código de Conduta">
+  </a>
+</p>
 
-Saiba mais sobre os Territórios Inteligentes;  
-
-Saiba mais sobre o Mosaico 
-
-Botão: Código de Conduta 
