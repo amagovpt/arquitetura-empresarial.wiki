@@ -1,0 +1,1 @@
+![footer](https://github.com/amagovpt/arquitetura-empresarial/blob/main/CTA_cdp_territoriosinteligentes_sabermais.jpg)
