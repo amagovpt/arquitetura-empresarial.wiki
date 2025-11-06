@@ -1,3 +1,5 @@
+![O que é o Portal dos Territórios Inteligentes?](https://github.com/amagovpt/arquitetura-empresarial/blob/main/portal.jpg)
+
 O Portal dos Territórios Inteligentes é a plataforma digital oficial que reúne, num único espaço, ferramentas, conteúdos, recursos e legislação ligados à Estratégia Nacional de Territórios Inteligentes (ENTI). Funciona como um ponto de referência para municípios, entidades públicas, cidadãos e todos os agentes do ecossistema territorial, facilitando o acesso à informação e ao apoio técnico necessários para o desenvolvimento de projetos inteligentes. 
 
 Mais do que um repositório, o portal é um ponto de encontro e articulação entre diferentes agentes, desde autarquias e comunidades intermunicipais até à academia e aos cidadãos, promovendo a partilha de conhecimento, a transparência e a colaboração. Foi desenhado para incentivar a participação e o envolvimento dos cidadãos e, ao disponibilizar recursos e exemplos práticos, apoia a implementação de iniciativas locais e reforça as redes colaborativas. 
