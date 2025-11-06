@@ -4,7 +4,7 @@ A Comunidade de Prática de Territórios Inteligentes é um espaço digital cola
 
 O principal objetivo desta comunidade é contribuir para a implementação e evolução da Estratégia Nacional de Territórios Inteligentes (ENTI), promovendo a cooperação e a aprendizagem mútua entre administrações locais, organismos públicos e parceiros estratégicos. 
 
-Os seus membros podem explorar temas essenciais da estratégia, como a Plataforma de Gestão Urbana (PGU), os Gémeos Abertos, as Verticais, dados abertos, sustentabilidade, transformação digital, interoperabilidade, capacitação e monitorização de políticas públicas, sempre com o foco na criação de valor para cidadãos e territórios. 
+Os seus membros podem explorar temas essenciais da estratégia, como a Plataforma de Gestão Urbana (PGU), os Gémeos Digitais, as Verticais, dados abertos, sustentabilidade, transformação digital, interoperabilidade, capacitação e monitorização de políticas públicas, sempre com o foco na criação de valor para cidadãos e territórios. 
 
 Explore, partilhe e contribua: cada participação aproxima-nos de um futuro mais inteligente para todos. 
 
