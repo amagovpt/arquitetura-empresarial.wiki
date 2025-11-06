@@ -1,3 +1,5 @@
+![Código de Conduta](https://github.com/amagovpt/arquitetura-empresarial/blob/main/c%C3%B3digo.jpg)
+
 # Propósito 
 
 Este Código de Conduta estabelece os princípios orientadores da participação na Comunidade de prática dos territórios inteligentes. Pretende assegurar um ambiente colaborativo, respeitador, inclusivo e produtivo, onde todos os membros se sintam valorizados e motivados a contribuir para os territórios inteligentes e para a modernização digital da administração pública. 
