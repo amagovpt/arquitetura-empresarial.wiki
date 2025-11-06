@@ -1,3 +1,5 @@
+![Home](https://github.com/amagovpt/arquitetura-empresarial/blob/main/Capa_cdp_territoriosinteligentes_V1.jpg)
+
 A Comunidade de Prática de Territórios Inteligentes é um espaço digital colaborativo que reúne profissionais, municípios e entidades dedicados a tornar os territórios mais sustentáveis, inovadores e inclusivos. Aqui, ideias, experiências e conhecimento são partilhados para apoiar a transformação dos territórios em ecossistemas interligados, centrados nas pessoas e orientados por dados, tecnologias e modelos de governação. 
 
 O principal objetivo desta comunidade é contribuir para a implementação e evolução da Estratégia Nacional de Territórios Inteligentes (ENTI), promovendo a cooperação e a aprendizagem mútua entre administrações locais, organismos públicos e parceiros estratégicos. 
