@@ -1,3 +1,5 @@
+![O que são os Territórios Inteligentes?](https://github.com/amagovpt/arquitetura-empresarial/blob/main/territ%C3%B3rios.jpg)
+
 Os territórios inteligentes são cidades, regiões ou áreas que utilizam, de forma coordenada e estratégica, tecnologias de informação, comunicação e análise de dados para gerir melhor os seus serviços, infraestruturas e recursos. O objetivo é simples: colocar a inovação e o conhecimento ao serviço de um desenvolvimento territorial mais equilibrado, sustentável e centrado nas pessoas. 
 
 Num território inteligente, o essencial é transformar dados em ação. Recolher informação sobre mobilidade, energia, ambiente ou serviços públicos, analisá-la e aplicá-la de forma prática, para melhorar a qualidade de vida, impulsionar a economia e reforçar a sustentabilidade ambiental. 
