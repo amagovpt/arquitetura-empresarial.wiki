@@ -11,15 +11,14 @@ A Comunidade de Prática dos Territórios Inteligentes está integrada no Portal
 Explore, partilhe e contribua: cada participação aproxima-nos de um futuro mais inteligente para todos. 
 
 
-.
 <p align="center">
   <a href="https://territoriosinteligentes.gov.pt/" target="_blank">
-    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20os%20Territórios%20Inteligentes-22b373?style=for-the-badge&logoColor=white" alt="Saiba mais sobre os Territórios Inteligentes">
+    <img src="https://img.shields.io/badge/Visite%20aqui%20o%20Portal%20dos%20Territórios%20Inteligentes-333333?style=for-the-badge&logoColor=white" alt="Visite aqui o Portal dos Territórios Inteligentes">
+  </a>
+  <a href="https://mosaico.gov.pt/areas-tecnicas/territorios-inteligentes" target="_blank">
+    <img src="https://img.shields.io/badge/Conheça%20a%20área%20técnica%20dos%20Territórios%20Inteligentes-333333?style=for-the-badge&logoColor=white" alt="Conheça a área técnica dos Territórios Inteligentes">
   </a>
   <a href="https://mosaico.gov.pt/" target="_blank">
-    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico-0a02a2?style=for-the-badge&logoColor=white" alt="Saiba mais sobre o Mosaico">
-  </a>
-  <a href="https://github.com/AMA-Portugal/.github/blob/main/CODE_OF_CONDUCT.md" target="_blank">
-    <img src="https://img.shields.io/badge/Código%20de%20Conduta-808080?style=for-the-badge&logoColor=white" alt="Código de Conduta">
+    <img src="https://img.shields.io/badge/Explore%20o%20Portal%20Mosaico-333333?style=for-the-badge&logoColor=white" alt="Explore o Portal Mosaico">
   </a>
 </p>
