@@ -10,8 +10,8 @@ digitais;
 * **Promoção da inovação colaborativa**, com base em desafios comuns e soluções 
 partilhadas.
 
-Junte-se à Comunidade de Prática dos Territórios Inteligentes e faça parte da rede que está 
-a construir o futuro mais digital e sustentável dos territórios em Portugal.
+**Junte-se à Comunidade de Prática dos Territórios Inteligentes** e faça parte da rede que está 
+a construir **o futuro mais digital e sustentável dos territórios em Portugal**.
 
 <p align="center">
   <a href="https://territoriosinteligentes.gov.pt/" target="_blank">
