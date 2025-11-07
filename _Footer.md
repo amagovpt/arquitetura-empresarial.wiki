@@ -1,1 +1,1 @@
-![footer](https://github.com/amagovpt/arquitetura-empresarial/blob/main/CTA_cdp_territoriosinteligentes_sabermais.jpg)
+![footer](https://github.com/amagovpt/arquitetura-empresarial/blob/main/Rodape_TI.jpg)
