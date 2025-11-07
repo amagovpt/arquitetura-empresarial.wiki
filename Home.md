@@ -19,6 +19,6 @@ Explore, partilhe e contribua: cada participação aproxima-nos de um futuro mai
     <img src="https://img.shields.io/badge/Conheça%20a%20área%20técnica%20dos%20Territórios%20Inteligentes-333333?style=for-the-badge&logoColor=white" alt="Conheça a área técnica dos Territórios Inteligentes">
   </a>
   <a href="https://mosaico.gov.pt/" target="_blank">
-    <img src="https://img.shields.io/badge/Explore%20o%20Portal%20Mosaico-333333?style=for-the-badge&logoColor=white" alt="Explore o Portal Mosaico">
+    <img src="https://img.shields.io/badge/Explore%20o%20Mosaico-333333?style=for-the-badge&logoColor=white" alt="Explore o Portal Mosaico">
   </a>
 </p>
