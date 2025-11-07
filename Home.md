@@ -1,15 +1,16 @@
 ![Home](https://github.com/amagovpt/arquitetura-empresarial/blob/main/Capa_Home.jpg)
 
-A Comunidade de Prática de Territórios Inteligentes é um espaço digital colaborativo que reúne profissionais, municípios e entidades dedicados a tornar os territórios mais sustentáveis, inovadores e inclusivos. Aqui, ideias, experiências e conhecimento são partilhados para apoiar a transformação dos territórios em ecossistemas interligados, centrados nas pessoas e orientados por dados, tecnologias e modelos de governação. 
+A comunidade de prática dos Territórios Inteligentes é um espaço colaborativo criado no 
+âmbito da Estratégia Nacional de Territórios Inteligentes (ENTI), com os seguintes propósitos:
 
-O principal objetivo desta comunidade é contribuir para a implementação e evolução da Estratégia Nacional de Territórios Inteligentes (ENTI), promovendo a cooperação e a aprendizagem mútua entre administrações locais, organismos públicos e parceiros estratégicos. 
-
-Os seus membros podem explorar temas essenciais da estratégia, como a Plataforma de Gestão Urbana (PGU), os Gémeos Digitais, as Verticais, dados abertos, sustentabilidade, transformação digital, interoperabilidade, capacitação e monitorização de políticas públicas, sempre com o foco na criação de valor para cidadãos e territórios.
-
-A Comunidade de Prática dos Territórios Inteligentes está integrada no Portal dos Territórios Inteligentes, financiado pelo Plano de Recuperação e Resiliência e pelo programa NextGenerationEU.
-
-Explore, partilhe e contribua: cada participação aproxima-nos de um futuro mais inteligente para todos. 
-
+• Troca de ideias e experiências entre municípios, entidades intermunicipais e outros 
+agentes da administração pública relevantes.
+• Esclarecimento de dúvidas técnicas e apoio mútuo na implementação de soluções 
+digitais.
+• Promoção da inovação colaborativa, com base em desafios comuns e soluções 
+partilhadas.
+Junte-se à Comunidade de Prática dos Territórios Inteligentes e faça parte da rede que está 
+a construir o futuro mais digital e sustentável dos territórios em Portugal.
 
 <p align="center">
   <a href="https://territoriosinteligentes.gov.pt/" target="_blank">
