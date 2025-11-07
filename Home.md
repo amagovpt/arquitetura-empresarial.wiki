@@ -1,13 +1,13 @@
 ![Home](https://github.com/amagovpt/arquitetura-empresarial/blob/main/Capa_Home.jpg)
 
-A comunidade de prática dos Territórios Inteligentes é um espaço colaborativo criado no 
+**A comunidade de prática dos Territórios Inteligentes** é um espaço colaborativo criado no 
 âmbito da Estratégia Nacional de Territórios Inteligentes (ENTI), com os seguintes propósitos:
 
-* Troca de ideias e experiências entre municípios, entidades intermunicipais e outros 
+* **Troca de ideias e experiências** entre municípios, entidades intermunicipais e outros 
 agentes da administração pública relevantes;
-* Esclarecimento de dúvidas técnicas e apoio mútuo na implementação de soluções 
+* **Esclarecimento de dúvidas técnicas** e apoio mútuo na implementação de soluções 
 digitais;
-* Promoção da inovação colaborativa, com base em desafios comuns e soluções 
+* **Promoção da inovação colaborativa**, com base em desafios comuns e soluções 
 partilhadas.
 
 Junte-se à Comunidade de Prática dos Territórios Inteligentes e faça parte da rede que está 
