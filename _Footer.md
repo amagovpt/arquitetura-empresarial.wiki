@@ -1,1 +1,1 @@
-![footer](https://github.com/amagovpt/arquitetura-empresarial/blob/main/Rodape_TI.jpg)
+![footer](https://github.com/amagovpt/arquitetura-empresarial/blob/main/Rodape_TI_cores.jpg)
